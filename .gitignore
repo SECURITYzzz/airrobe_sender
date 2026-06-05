@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+
+venv/
+.venv/
+
+.idea/
+
+blacklist/*.db
+settings/settings.json
+
+*.exe
+build/
+dist/
+*.spec
